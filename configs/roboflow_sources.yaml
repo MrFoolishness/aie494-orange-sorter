@@ -1,0 +1,46 @@
+sources:
+  - name: fresh_rotten_orange_classifier
+    workspace: neha-chandekar-yxsnl
+    project: fresh-rotten-orange-classifier
+    version: 2
+    format: yolov8
+    expected_images: 3852
+    source_url: https://universe.roboflow.com/neha-chandekar-yxsnl/fresh-rotten-orange-classifier
+    license: CC BY 4.0
+    citation_key: fresh-rotten-orange-classifier_dataset
+    class_aliases:
+      good_orange:
+        - Fresh Orange
+      spoiled_orange:
+        - Rotten Orange
+
+  - name: orange_defect
+    workspace: mydetect-o2wvw
+    project: orange-defect
+    version: 3
+    format: yolov8
+    expected_images: 1819
+    source_url: https://universe.roboflow.com/mydetect-o2wvw/orange-defect
+    license: CC BY 4.0
+    citation_key: orange-defect_dataset
+    class_aliases:
+      good_orange:
+        - Fresh Oranges
+      spoiled_orange:
+        - Rotten Oranges
+
+  - name: orange_detection_uts
+    workspace: university-of-technology-and-science
+    project: orange-detection-ursph
+    version: 6
+    format: yolov8
+    expected_images: 2832
+    source_url: https://universe.roboflow.com/university-of-technology-and-science/orange-detection-ursph
+    license: CC BY 4.0
+    citation_key: orange-detection-ursph_dataset
+    class_aliases:
+      good_orange:
+        - fresh orange
+      spoiled_orange:
+        - rotten orange
+

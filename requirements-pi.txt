@@ -1,0 +1,3 @@
+# Optional Raspberry Pi servo-control dependency for src/realtime_sorter_gpio18.py.
+# Install this on the Raspberry Pi only, after installing requirements.txt.
+RPi.GPIO>=0.7.1
